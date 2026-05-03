@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip *)",
+      "WebFetch(domain:dify.ai)",
+      "WebSearch",
+      "Bash(./mvnw compile *)",
+      "Bash(where mvn *)",
+      "Bash(java -version)",
+      "Read(//c//**)",
+      "Read(//c/Program Files/**)",
+      "Bash(./mvnw dependency:tree -pl hify-common -Dincludes=com.baomidou:mybatis-plus-boot-starter -q)",
+      "Bash(mysqladmin ping *)",
+      "Bash(redis-cli ping *)",
+      "Bash(./mvnw spring-boot:run -pl hify-web -Dspring-boot.run.profiles=local -q)",
+      "Bash(curl -s http://localhost:8080/api/v1/health)",
+      "Bash(./mvnw install *)",
+      "Bash(pkill -f \"spring-boot:run\")",
+      "Bash(pkill -f \"hify\")",
+      "Bash(rm -f /tmp/hify.log)",
+      "Bash(./mvnw clean *)",
+      "Bash(jar tf *)",
+      "Bash(javap -p -cp __TRACKED_VAR__/.m2/repository/com/baomidou/mybatis-plus-extension/3.5.10/mybatis-plus-extension-3.5.10.jar com.baomidou.mybatisplus.extension.plugins.pagination.DialectFactory)",
+      "Bash(javap -p -cp __TRACKED_VAR__/.m2/repository/com/baomidou/mybatis-plus-extension/3.5.10/mybatis-plus-extension-3.5.10.jar com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(curl -s http://localhost:8080/nonexistent)"
+    ]
+  }
+}

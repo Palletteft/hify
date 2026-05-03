@@ -1,0 +1,131 @@
+/* ============================================================
+   Element Plus 全局样式覆盖 — 载入 tokens.css 后生效
+   ============================================================ */
+
+/* --- 主要按钮 — 蓝紫渐变 --- */
+.el-button--primary {
+  --el-button-bg-color: transparent;
+  --el-button-border-color: transparent;
+  --el-button-text-color: #fff;
+  background: var(--gradient-primary);
+  border: none;
+  transition: all var(--transition-fast);
+}
+.el-button--primary:hover {
+  background: var(--gradient-primary-hover);
+  box-shadow: 0 2px 8px rgba(108, 92, 231, 0.35);
+  transform: translateY(-1px);
+}
+.el-button--primary:active {
+  background: linear-gradient(135deg, #5a4bd1, #4a3db5);
+  transform: translateY(0);
+}
+
+/* --- 次要按钮 — 白色边框 --- */
+.el-button--default {
+  --el-button-bg-color: var(--bg-surface);
+  --el-button-border-color: var(--border-default);
+  --el-button-text-color: var(--text-primary);
+  transition: all var(--transition-fast);
+}
+.el-button--default:hover {
+  --el-button-border-color: var(--color-primary-400);
+  --el-button-text-color: var(--color-primary-500);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+/* --- 危险按钮 --- */
+.el-button--danger {
+  transition: all var(--transition-fast);
+}
+.el-button--danger:hover {
+  box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+}
+
+/* --- 文字链接按钮 --- */
+.el-button.is-link {
+  font-weight: 500;
+}
+
+/* --- 输入框 --- */
+.el-input__wrapper {
+  transition: box-shadow var(--transition-fast), border-color var(--transition-fast);
+  border-radius: var(--radius-md);
+}
+.el-input.is-focus .el-input__wrapper {
+  box-shadow: 0 0 0 1px var(--color-primary-500) inset;
+}
+
+/* --- 表格 --- */
+.el-table {
+  --el-table-border-color: var(--border-light);
+  --el-table-header-bg-color: #f8f8fc;
+  border-radius: var(--card-radius);
+  overflow: hidden;
+}
+.el-table th.el-table__cell {
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+}
+.el-table .el-table__row:hover > td {
+  background-color: var(--bg-hover);
+}
+
+/* --- 卡片 --- */
+.el-card {
+  border-radius: var(--card-radius);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--card-shadow);
+  background: var(--card-bg);
+  transition: box-shadow var(--transition-base);
+}
+.el-card:hover {
+  box-shadow: var(--shadow-sm);
+}
+.el-card__body {
+  padding: var(--card-padding);
+}
+
+/* --- 标签 / Badge --- */
+.el-tag {
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+}
+.el-tag--dark.el-tag--success {
+  background: var(--color-accent-500);
+  border-color: var(--color-accent-500);
+}
+
+/* --- 面包屑 --- */
+.el-breadcrumb__inner {
+  font-weight: 500;
+}
+.el-breadcrumb__item:last-child .el-breadcrumb__inner {
+  color: var(--text-primary);
+}
+
+/* --- 分页 --- */
+.el-pagination {
+  margin-top: var(--space-md);
+}
+.el-pagination .el-pager li.is-active {
+  background: var(--gradient-primary);
+}
+
+/* --- 对话框 --- */
+.el-dialog {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+}
+.el-overlay {
+  backdrop-filter: blur(2px);
+}
+
+/* --- 头像 --- */
+.el-avatar {
+  background: var(--gradient-primary);
+  font-weight: 600;
+}
